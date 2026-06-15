@@ -45,4 +45,4 @@ project/
 
 ## Author
 
-Gourav Parashar
+Gaurav Parashar

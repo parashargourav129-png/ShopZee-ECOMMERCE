@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>ShopZee Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h1>ShopZee</h1>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cart.html">Orders</a></li>
+            <li><a href="logout.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <section class="dashboard-hero">
+        <h1>Welcome Back, Gaurav <i class="fa-solid fa-hands-clapping"></i></h1>
+        <p>Manage your orders, wishlist and account information.</p>
+    </section>
+
+    <section class="stats-container">
+
+        <div class="stat-card">
+            <h2>15</h2>
+            <p>Total Orders</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>5</h2>
+            <p>Wishlist Items</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>10</h2>
+            <p>Delivered</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>2</h2>
+            <p>Pending</p>
+        </div>
+
+    </section>
+
+    <section class="orders-section">
+
+        <h2>Recent Orders</h2>
+       
+        <a href="my_orders.html" class="order-link">
+
+        <div class="order-card">
+
+            <img src="Project\images\15.jpg" alt="iPhone">
+             
+            
+            <div class="order-info">
+                <h3>iPhone 15 Pro Max</h3>
+                <p>Order ID: #1001</p>
+                <span class="delivered">Delivered</span>
+            </div>
+
+            <h3>₹1,19,999</h3>
+
+        </div>
+        </a>
+
+
+         <a href="my_orders.html" class="order-link">
+             <div class="order-card">
+
+             <img src=Project\images\running.jpg alt="Nike">
+
+             <div class="order-info">
+                <h3>Nike Air Max</h3>
+                <p>Order ID: #1002</p>
+                <span class="pending">Pending</span>
+             </div>
+
+             <h3>₹12,999</h3>
+
+             </div>
+         </a>
+
+    </section>
+
+    
+    <section class="profile-card">
+
+        <h2>Account Information</h2>
+
+        <p><strong>Name:</strong> Gaurav</p>
+        <p><strong>Email:</strong> gaurav@email.com</p>
+        <p><strong>Phone:</strong> +91 9876543210</p>
+        <p><strong>Address:</strong> India</p>
+
+        <button>Edit Profile</button>
+
+    </section>
+
+</body>
+</html>

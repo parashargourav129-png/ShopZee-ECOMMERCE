@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">ShopZee</div>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+    </nav>
+
+
+</header>
+
+<section class="checkout-page">
+
+    <div class="checkout-form">
+
+        <h2>Billing Details</h2>
+
+        <form action="order_successfullpage.html">
+
+            <div class="form-group">
+                <input type="text" id="name" placeholder="Full Name" oninput="this.value=this.value.replace(/[^A-Za-z ]/g,'')" required>
+            </div>
+
+            <div class="form-group">
+                <input type="email" id="email" placeholder="Email Address" oninput="this.value=this.value.replace(/[^a-zA-Z0-9@._-]/g,'')">
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="phone" placeholder="Phone Number" maxlength="10" oninput="this.value=this.value.replace(/\D/g,'')">
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="city" placeholder="City" oninput="this.value=this.value.replace(/[^A-Za-z ]/g,'')" required>
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="state" placeholder="State" oninput="this.value=this.value.replace(/[^A-Za-z ]/g,'')" required>
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="pincode" placeholder="Pincode" maxlength="6" oninput="this.value=this.value.replace(/\D/g,'')" required>
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="address" placeholder="Address" oninput="this.value=this.value.replace(/[^A-Za-z0-9 ,./#-]/g,'')" required>
+            </div>
+
+            <button type="submit" class="place-order-btn">
+                Place Order
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="checkout-summary">
+
+        <h2>Order Summary</h2>
+
+        <div class="summary-item">
+            <span>iPhone 15 Pro</span>
+            <span>₹1,19,999</span>
+        </div>
+
+        <div class="summary-item">
+            <span>Headphones</span>
+            <span>₹4,999</span>
+        </div>
+
+        <hr>
+
+        <div class="summary-item">
+            <strong>Total</strong>
+            <strong>₹1,24,998</strong>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
